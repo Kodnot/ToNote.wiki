@@ -80,7 +80,7 @@ shortcuts, autosave, navigation etc.  Check backlog for details)
 
 
 
-      Backlog on Trello:  https://trello.com/b/UFIVWG18/tonote-core 
+      Backlog on Trello: [Backlog](https://trello.com/b/UFIVWG18/tonote-core) 
 
 
 
@@ -88,7 +88,7 @@ shortcuts, autosave, navigation etc.  Check backlog for details)
 
 
 
-      GitHub repository link:  https://github.com/Kodnot/Tonote
+      GitHub repository link:  [Repository](https://github.com/Kodnot/Tonote)
 
 ![b](https://user-images.githubusercontent.com/47780395/57228780-48d82c80-701d-11e9-803e-117dec4f5ca8.PNG)
 ![c](https://user-images.githubusercontent.com/47780395/57228786-4bd31d00-701d-11e9-831d-e1938456391d.PNG)
