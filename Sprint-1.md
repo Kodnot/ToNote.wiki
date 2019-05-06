@@ -90,4 +90,9 @@ shortcuts, autosave, navigation etc.  Check backlog for details)
 
 
 
-      GitHub repository link:  https://github.com/Kodnot/Tonote 
+      GitHub repository link:  https://github.com/Kodnot/Tonote
+
+![b](https://user-images.githubusercontent.com/47780395/57228780-48d82c80-701d-11e9-803e-117dec4f5ca8.PNG)
+![c](https://user-images.githubusercontent.com/47780395/57228786-4bd31d00-701d-11e9-831d-e1938456391d.PNG)
+![d](https://user-images.githubusercontent.com/47780395/57228787-4d044a00-701d-11e9-81b1-d9660cbed75b.PNG)
+![e](https://user-images.githubusercontent.com/47780395/57228789-4e357700-701d-11e9-8d53-e2c37c217dfe.PNG)
