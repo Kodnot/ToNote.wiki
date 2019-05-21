@@ -21,7 +21,7 @@ Note organization can easily be achieved by using tags - you can add tags to a n
 
 If you don't care about your notes and simply want a quick glance at what work you still have to do, you can switch over to the TODOs tab, where only all the todo items are displayed. These can be filtered by tag as well!
 
-Finally, to make sure that you don't loose your data or to move your notes between computers, you can use the import/export functionality.
+Finally, to make sure that you don't loose your data or to move your notes between computers, you can use the import/export functionality, which can be accessed through the settings window.
 
 ## Shortcuts
 
