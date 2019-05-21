@@ -17,7 +17,7 @@ All your changes are autosaved, so no need to worry about losing progress!
 Also, if you don't like your workspace becoming crowded, it is possible
 to delete a created note.
 
-Note organization can easily be achieved by using tags - you can add tags to a note, remove them and most importantly filter notes by tags so that only the relevant information is displayed.
+Note organization can easily be achieved by using tags - you can add tags to a note, remove them and most importantly filter notes by tags so that only the relevant information is displayed. You can also filter notes directly by their names, selecting only particular notes to display.
 
 If you don't care about your notes and simply want a quick glance at what work you still have to do, you can switch over to the TODOs tab, where only all the todo items are displayed. These can be filtered by tag as well!
 
